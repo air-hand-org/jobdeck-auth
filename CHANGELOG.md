@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.3](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.2...v1.4.3) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** update module buf.build/go/protovalidate to v1.4.1 ([#125](https://github.com/air-hand-org/jobdeck-auth/issues/125)) ([e43e002](https://github.com/air-hand-org/jobdeck-auth/commit/e43e002407071fd78f9460ef98cc545099af9b23))
+* **deps:** update module github.com/pressly/goose/v3 to v3.30.2 ([#139](https://github.com/air-hand-org/jobdeck-auth/issues/139)) ([ae6b49f](https://github.com/air-hand-org/jobdeck-auth/commit/ae6b49f8f703b5cfd8e903d224853d1d0d1763dc))
+
 ## [1.4.2](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.1...v1.4.2) (2026-11-17)
 
 
