@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.4](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.3...v1.4.4) (2026-11-30)
+
+
+### Bug Fixes
+
+* **ci:** split image ([#141](https://github.com/air-hand-org/jobdeck-auth/issues/141)) ([8e205fb](https://github.com/air-hand-org/jobdeck-auth/commit/8e205fb7d79b07f8624ddeed8f1d44cc72b9e81e))
+
 ## [1.4.3](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.2...v1.4.3) (2026-11-29)
 
 
