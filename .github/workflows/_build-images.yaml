@@ -57,6 +57,7 @@ jobs:
           push: false
           load: true
           tags: jobdeck-auth:test
+          target: ${{ matrix.target.stage }}
           cache-from: type=gha,scope=${{ matrix.target.stage }}
           cache-to: type=gha,mode=max,scope=${{ matrix.target.stage }}
       - name: Test auth HTTP and gRPC routing
@@ -126,6 +127,7 @@ jobs:
           platforms: linux/amd64
           push: true
           tags: ${{ env.AR_IMAGE }}
+          target: ${{ matrix.target.stage }}
           cache-from: type=gha,scope=${{ matrix.target.stage }}
           cache-to: type=gha,mode=max,scope=${{ matrix.target.stage }}
       - name: Login to GHCR
