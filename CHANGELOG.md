@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.4.5](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.4...v1.4.5) (2026-12-01)
+
+
+### Bug Fixes
+
+* include migrator images in release promotion ([90f1c7a](https://github.com/air-hand-org/jobdeck-auth/commit/90f1c7a79b84d6f52cafef9c2fec5a10a720fde7))
+* **release:** notify Jobdeck of the migrator image ([#145](https://github.com/air-hand-org/jobdeck-auth/issues/145)) ([90f1c7a](https://github.com/air-hand-org/jobdeck-auth/commit/90f1c7a79b84d6f52cafef9c2fec5a10a720fde7))
+
 ## [1.4.4](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.3...v1.4.4) (2026-11-30)
 
 
