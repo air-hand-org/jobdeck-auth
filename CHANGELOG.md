@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.6](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.5...v1.4.6) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/golang-jwt/jwt/v5 to v5.4.0 ([#149](https://github.com/air-hand-org/jobdeck-auth/issues/149)) ([76620b6](https://github.com/air-hand-org/jobdeck-auth/commit/76620b6a704dd0e8ccf4132028d73d95f19ec0a2))
+
 ## [1.4.5](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.4...v1.4.5) (2026-12-01)
 
 
