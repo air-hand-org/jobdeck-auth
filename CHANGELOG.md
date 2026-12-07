@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.4.6](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.5...v1.4.6) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/exaring/otelpgx to v0.14.0 ([#151](https://github.com/air-hand-org/jobdeck-auth/issues/151)) ([79a179c](https://github.com/air-hand-org/jobdeck-auth/commit/79a179c49b25534a4fb8ca15351704ba24940630))
+* **deps:** update module github.com/golang-jwt/jwt/v5 to v5.4.0 ([#149](https://github.com/air-hand-org/jobdeck-auth/issues/149)) ([76620b6](https://github.com/air-hand-org/jobdeck-auth/commit/76620b6a704dd0e8ccf4132028d73d95f19ec0a2))
+* **deps:** update opentelemetry-go monorepo to v1.48.0 ([#152](https://github.com/air-hand-org/jobdeck-auth/issues/152)) ([7fc6f9d](https://github.com/air-hand-org/jobdeck-auth/commit/7fc6f9d0b86c30a26064ec2150eb4aa7eabb332e))
+
 ## [1.4.5](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.4...v1.4.5) (2026-12-01)
 
 
