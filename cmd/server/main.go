@@ -30,7 +30,7 @@ import (
 	"connectrpc.com/grpchealth/v2"
 	"connectrpc.com/grpcreflect/v2"
 	"connectrpc.com/validate"
-	"go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp"
+
 	"golang.org/x/sync/errgroup"
 
 	"github.com/exaring/otelpgx"
@@ -155,7 +155,7 @@ func main() {
 	protocols.SetUnencryptedHTTP2(true)
 	httpServer := &http.Server{
 		Addr:              fmt.Sprintf(":%s", port),
-		Handler:           otelhttp.NewHandler(mux, "auth"),
+		Handler:           telemetry.WrapHTTP(mux),
 		Protocols:         protocols,
 		ReadHeaderTimeout: 5 * time.Second,
 	}
