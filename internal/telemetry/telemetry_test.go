@@ -25,11 +25,13 @@ func TestWrapHTTPContinuesRemoteTrace(t *testing.T) {
 
 	request := httptest.NewRequest(http.MethodPost, "/jobdeck.auth.v1.AuthService/ExchangeExternalToken", nil)
 	request.Header.Set("traceparent", "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01")
+	var validSpanContext bool
 	WrapHTTP(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
-		require.True(t, trace.SpanContextFromContext(r.Context()).IsValid())
+		validSpanContext = trace.SpanContextFromContext(r.Context()).IsValid()
 		w.WriteHeader(http.StatusOK)
 	})).ServeHTTP(httptest.NewRecorder(), request)
 
+	require.True(t, validSpanContext)
 	spans := recorder.Ended()
 	require.Len(t, spans, 1)
 	require.Equal(t, "4bf92f3577b34da6a3ce929d0e0e4736", spans[0].SpanContext().TraceID().String())
