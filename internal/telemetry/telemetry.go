@@ -3,6 +3,7 @@ package telemetry
 
 import (
 	"context"
+
 	"os"
 
 	"go.opentelemetry.io/otel"
@@ -15,7 +16,7 @@ import (
 
 // Init configures tracing for the named service and returns its shutdown function.
 func Init(ctx context.Context, serviceName string) (func(context.Context) error, error) {
-	if os.Getenv("OTEL_EXPORTER_OTLP_ENDPOINT") == "" {
+	if os.Getenv("OTEL_EXPORTER_OTLP_TRACES_ENDPOINT") == "" && os.Getenv("OTEL_EXPORTER_OTLP_ENDPOINT") == "" {
 		return func(context.Context) error {
 			return nil
 		}, nil
