@@ -1,5 +1,19 @@
 # Changelog
 
+## [1.5.0](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.6...v1.5.0) (2026-12-08)
+
+
+### Features
+
+* **telemetry:** extract W3C trace context at auth ingress ([#156](https://github.com/air-hand-org/jobdeck-auth/issues/156)) ([7fa72da](https://github.com/air-hand-org/jobdeck-auth/commit/7fa72da1a7c38b222b885c114099278db2cf5c33))
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/air-hand-org/api-contracts/packages/jobdeck/auth to v1.6.3 ([#155](https://github.com/air-hand-org/jobdeck-auth/issues/155)) ([8529bf6](https://github.com/air-hand-org/jobdeck-auth/commit/8529bf6ac24cb990b4d19d8c09d9b1ab7c221aaf))
+* **deps:** update module go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp to v0.73.0 ([#157](https://github.com/air-hand-org/jobdeck-auth/issues/157)) ([b5aae50](https://github.com/air-hand-org/jobdeck-auth/commit/b5aae50639608a8d3b729b3b30d1f83ce3cefb80))
+* **deps:** update module golang.org/x/crypto to v0.60.0 ([#153](https://github.com/air-hand-org/jobdeck-auth/issues/153)) ([a69736e](https://github.com/air-hand-org/jobdeck-auth/commit/a69736e2ec9ce9464726caf22420520ebf1cc3ec))
+
 ## [1.4.6](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.5...v1.4.6) (2026-12-07)
 
 
