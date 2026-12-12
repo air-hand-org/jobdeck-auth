@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.1](https://github.com/air-hand-org/jobdeck-auth/compare/v1.5.0...v1.5.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update module google.golang.org/grpc to v1.85.1 ([#164](https://github.com/air-hand-org/jobdeck-auth/issues/164)) ([f7f18e3](https://github.com/air-hand-org/jobdeck-auth/commit/f7f18e3846ed00311485991efc86d00df763381c))
+
 ## [1.5.0](https://github.com/air-hand-org/jobdeck-auth/compare/v1.4.6...v1.5.0) (2026-12-08)
 
 
