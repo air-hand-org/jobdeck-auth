@@ -8,7 +8,7 @@ require (
 	connectrpc.com/grpchealth/v2 v2.1.0
 	connectrpc.com/grpcreflect/v2 v2.0.0
 	connectrpc.com/validate v0.9.0
-	github.com/air-hand-org/api-contracts/packages/jobdeck/auth v1.6.3
+	github.com/air-hand-org/api-contracts/packages/jobdeck/auth v1.6.4
 	github.com/cockroachdb/errors v1.14.0
 	github.com/exaring/otelpgx v0.14.0
 	github.com/golang-jwt/jwt/v5 v5.4.0
