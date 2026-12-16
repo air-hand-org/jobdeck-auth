@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.5.2](https://github.com/air-hand-org/jobdeck-auth/compare/v1.5.1...v1.5.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* **deps:** update dependency go to v1.27.5 ([#159](https://github.com/air-hand-org/jobdeck-auth/issues/159)) ([53d42d8](https://github.com/air-hand-org/jobdeck-auth/commit/53d42d80d78b69b70fd633f1c23be60088149406))
+* **deps:** update module connectrpc.com/connect/v2 to v2.2.0 ([#162](https://github.com/air-hand-org/jobdeck-auth/issues/162)) ([ed750d5](https://github.com/air-hand-org/jobdeck-auth/commit/ed750d504a70e3ff273803dd7d57f70d4a21fc5f))
+* **deps:** update module github.com/air-hand-org/api-contracts/packages/jobdeck/auth to v1.6.4 ([#172](https://github.com/air-hand-org/jobdeck-auth/issues/172)) ([07f9211](https://github.com/air-hand-org/jobdeck-auth/commit/07f9211601991bc5688d4f01c51cd6ba87281de5))
+* **deps:** update module golang.org/x/crypto to v0.61.0 ([#169](https://github.com/air-hand-org/jobdeck-auth/issues/169)) ([2e18ddf](https://github.com/air-hand-org/jobdeck-auth/commit/2e18ddfc668e32bcf4f56afa5b4dc7d131dd489f))
+* **deps:** update module google.golang.org/grpc to v1.86.0 ([#175](https://github.com/air-hand-org/jobdeck-auth/issues/175)) ([c54d6a3](https://github.com/air-hand-org/jobdeck-auth/commit/c54d6a37b1232425df9043e039ae7a1b81efd8f5))
+
 ## [1.5.1](https://github.com/air-hand-org/jobdeck-auth/compare/v1.5.0...v1.5.1) (2026-12-12)
 
 
