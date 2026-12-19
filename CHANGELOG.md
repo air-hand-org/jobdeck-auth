@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.3](https://github.com/air-hand-org/jobdeck-auth/compare/v1.5.2...v1.5.3) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update module golang.org/x/crypto to v0.62.0 ([#182](https://github.com/air-hand-org/jobdeck-auth/issues/182)) ([caf97c0](https://github.com/air-hand-org/jobdeck-auth/commit/caf97c05ea838585db894c824c30dde46e08755b))
+
 ## [1.5.2](https://github.com/air-hand-org/jobdeck-auth/compare/v1.5.1...v1.5.2) (2026-12-15)
 
 
