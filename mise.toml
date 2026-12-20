@@ -4,7 +4,7 @@ go = "1.27.5"
 grpcurl = "1.9.4"
 watchexec = "2.9.1"
 
-node = "26.15.0"
+node = "26.15.1"
 "npm:@liam-hq/cli" = { version = "0.7.24", trust_policy_excludes = ["@swc/core@1.12.11"] }
 
 [env]
