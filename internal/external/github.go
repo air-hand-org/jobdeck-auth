@@ -8,7 +8,6 @@ import (
 	"github.com/air-hand-org/jobdeck-auth/internal/domain"
 	"github.com/google/go-github/v94/github"
 	"github.com/jferrl/go-githubauth"
-	"golang.org/x/oauth2"
 )
 
 type githubResolver struct {
@@ -18,11 +17,7 @@ type githubResolver struct {
 var _ app.ExternalIdentityResolver = (*githubResolver)(nil)
 
 func (r *githubResolver) Resolve(ctx context.Context, userAccessToken string) (domain.ExternalIdentity, error) {
-	client, err := github.NewClient(
-		github.WithHTTPClient(
-			oauth2.NewClient(ctx, githubauth.NewPersonalAccessTokenSource(userAccessToken)),
-		),
-	)
+	client, err := github.NewClient(github.WithTokenSource(githubauth.NewPersonalAccessTokenSource(userAccessToken)))
 	if err != nil {
 		return domain.ExternalIdentity{}, err
 	}
