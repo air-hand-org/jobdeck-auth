@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.5.4](https://github.com/air-hand-org/jobdeck-auth/compare/v1.5.3...v1.5.4) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/air-hand-org/api-contracts/packages/jobdeck/auth to v1.6.5 ([#199](https://github.com/air-hand-org/jobdeck-auth/issues/199)) ([6923338](https://github.com/air-hand-org/jobdeck-auth/commit/69233389e5959470042777b289109eb69412409c))
+* **deps:** update module github.com/google/go-github/v93 to v94 ([#192](https://github.com/air-hand-org/jobdeck-auth/issues/192)) ([5d8fdc0](https://github.com/air-hand-org/jobdeck-auth/commit/5d8fdc05c108427fe98fd4c3864edb615fe5a95e))
+* **deps:** update module github.com/jackc/pgx/v5 to v5.14.0 ([#195](https://github.com/air-hand-org/jobdeck-auth/issues/195)) ([a6f7b38](https://github.com/air-hand-org/jobdeck-auth/commit/a6f7b38ce01cc764b92e0ef75cb2b994fa5c339d))
+* **deps:** update module github.com/jackc/pgx/v5 to v5.14.1 ([#198](https://github.com/air-hand-org/jobdeck-auth/issues/198)) ([b30db31](https://github.com/air-hand-org/jobdeck-auth/commit/b30db31565a95df4594227501d38d30d4f4f1d0e))
+
 ## [1.5.3](https://github.com/air-hand-org/jobdeck-auth/compare/v1.5.2...v1.5.3) (2026-12-26)
 
 
